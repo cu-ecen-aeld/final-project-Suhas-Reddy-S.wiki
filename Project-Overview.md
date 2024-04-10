@@ -19,6 +19,10 @@ The motivation for this project is driven by our interest to delve into Advanced
 * Develop custom I2C driver to interface the display for warning signal. 
 * Interfacing buzzer, button, and motor with client Raspberry pi.
 
+# Stretched Goal
+
+* Use Yocto to Build image for Client Raspberry Pi
+
 # Target Build System
 
 * Buildroot
