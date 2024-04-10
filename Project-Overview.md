@@ -16,7 +16,7 @@ The motivation for this project is driven by our interest to delve into Advanced
 * Interfacing buzzer, button, and motor with client Raspberry pi.
 
 # Target Build System
-Buildroot
+* Buildroot
 
 # Hardware Platform
 ### Components to be used
@@ -27,12 +27,13 @@ Buildroot
 * Buzzer
 
 # Open Source Projects
-[Cameradriver](https://www.linuxtv.org/downloads/legacy/video4linux/v4l2dwgNew.html)
-[OpenCv](https://github.com/opencv/opencv)
-[I2Cdriver](https://www.kernel.org/doc/html/latest/i2c/writing-clients.html)
+* [Cameradriver](https://www.linuxtv.org/downloads/legacy/video4linux/v4l2dwgNew.html)
+* [OpenCv](https://github.com/opencv/opencv)
+* [I2Cdriver](https://www.kernel.org/doc/html/latest/i2c/writing-clients.html)
 
-
-
+# Previously Discussed Content
+* Buildroot Bringup
+* 
 
 
 
