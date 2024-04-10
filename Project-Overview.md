@@ -33,7 +33,23 @@ The motivation for this project is driven by our interest to delve into Advanced
 
 # Previously Discussed Content
 * Buildroot Bringup
-* 
+* Socket server application
+* Linux Device Driver
+
+# New Content
+* Building custom image for Raspberry Pi using Buildroot.
+* Custom I2C driver
+* Custom Camera driver
+
+# Shared Material
+* Hue Camera borrowed from E-store for RTES ECEN 5623
+
+# Source Code Organization
+* Buildroot: 
+* Server:
+* Client:
+
+
 
 
 
