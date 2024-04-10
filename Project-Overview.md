@@ -1,0 +1,14 @@
+# Overview
+
+The project, titled "Speed Limit Assist," is focused on developing a prototype system to help drivers maintain appropriate speeds on highways. It will utilize a forward-facing camera connected (over a custom camera driver) to a Raspberry Pi (acting as a server) to capture frame data, which is then transmitted to another Raspberry Pi (the client) via socket communication. This client Raspberry Pi will use OpenCV libraries for feature extraction. If the speed limit is exceeded, it will display a warning message, including the speed limit, through a custom I2C driver. Additionally, the client monitors the vehicle's speed and can assume control of the vehicle's acceleration to adhere to the speed limit. Control is returned to the driver when they press a designated button.
+
+# Motivation
+
+The motivation for this project is driven by our interest to delve into Advanced Driver Assistance Systems (ADAS) that prioritize the safety of drivers and passengers, with a particular focus on utilizing Embedded Linux. It offers a valuable chance to acquire knowledge and skills in developing Buildroot modules for custom drivers for the camera module and I2C display, as well as for socket server and client communication.
+
+# Goals
+
+* Build custom images for Raspberry Pi 3 model B using Buildroot target build system.
+* Build custom driver to interface camera with Raspberry Pi 3 model B to acquire data frames.
+ 
+
