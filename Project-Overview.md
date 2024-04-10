@@ -17,7 +17,7 @@ The motivation for this project is driven by our interest to delve into Advanced
 * Develop a socket server client application to establish communication between the server and client raspberry Pis.
 * Utilize OpenCv on Client Raspberry Pi for feature extraction and detection speed limit from the sign board.
 * Develop custom I2C driver to interface the display for warning signal. 
-* Interfacing buzzer, button, and motor with client Raspberry pi.
+* Interfacing buzzer, button, and motor with client Raspberry pi using GPIO.
 
 # Stretched Goal
 
@@ -35,6 +35,7 @@ The motivation for this project is driven by our interest to delve into Advanced
 * I2C display
 * DC motor
 * Buzzer
+* Button
 
 # Open Source Projects
 
@@ -53,6 +54,8 @@ The motivation for this project is driven by our interest to delve into Advanced
 * Building custom image for Raspberry Pi using Buildroot.
 * Custom I2C driver
 * Custom Camera driver
+* Implementing Client
+* GPIO for Buzzer, Button and Motor
 
 # Shared Material
 
