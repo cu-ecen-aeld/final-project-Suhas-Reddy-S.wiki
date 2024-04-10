@@ -9,6 +9,32 @@ The motivation for this project is driven by our interest to delve into Advanced
 # Goals
 
 * Build custom images for Raspberry Pi 3 model B using Buildroot target build system.
-* Build custom driver to interface camera with Raspberry Pi 3 model B to acquire data frames.
+* Develop custom driver to interface camera with Raspberry Pi 3 model B to acquire data frames.
+* Develop a socket server client application to establish communication between the server and client raspberry Pis.
+* Utilize OpenCv on Client Raspberry Pi for feature extraction and detection speed limit from the sign board.
+* Develop custom I2C driver to interface the display for warning signal. 
+* Interfacing buzzer, button, and motor with client Raspberry pi.
+
+# Target Build System
+Buildroot
+
+# Hardware Platform
+### Components to be used
+* 2 x Raspberry Pi 3 model B for server and client.
+* Hue USB camera from E-store
+* I2C display
+* DC motor
+* Buzzer
+
+# Open Source Projects
+[Cameradriver](https://www.linuxtv.org/downloads/legacy/video4linux/v4l2dwgNew.html)
+[OpenCv](https://github.com/opencv/opencv)
+[I2Cdriver](https://www.kernel.org/doc/html/latest/i2c/writing-clients.html)
+
+
+
+
+
+
  
 
