@@ -78,4 +78,4 @@ The motivation for this project is driven by our interest to delve into Advanced
 
 # Schedule Page
 
-[Project Schedule](https://github.com/users/krishnasuhagiya29/projects/1/views/1?groupedBy%5BcolumnId%5D=88552165)
+[Project Schedule](https://github.com/users/krishnasuhagiya29/projects/1/views/1)
