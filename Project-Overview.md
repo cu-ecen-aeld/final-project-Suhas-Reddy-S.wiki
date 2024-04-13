@@ -40,6 +40,8 @@ The motivation for this project is driven by our interest to delve into Advanced
 
 # Open Source Projects
 
+* [Buildroot - BusyBox](https://git.busybox.net/buildroot/?h=2022.02.x)
+* [G-Streamer](https://github.com/buildroot/buildroot/tree/2022.02.x/package/gstreamer1)
 * [Cameradriver](https://www.linuxtv.org/downloads/legacy/video4linux/v4l2dwgNew.html)
 * [OpenCv](https://github.com/opencv/opencv)
 * [I2Cdriver](https://www.kernel.org/doc/html/latest/i2c/writing-clients.html)
@@ -65,9 +67,9 @@ The motivation for this project is driven by our interest to delve into Advanced
 
 # Source Code Organization
 
-* Buildroot: 
-* Server:
-* Client:
+* [Server](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29)
+* [Client](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S)
+* [Driver](https://github.com/krishnasuhagiya29/final-project-assignment-krishna-suhas)
 
 # Group Overview
 
