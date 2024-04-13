@@ -1,6 +1,6 @@
 # Overview
 
-The project, titled "Speed Limit Assist," is focused on developing a prototype system to help drivers maintain appropriate speeds on highways. It will utilize a forward-facing camera connected (over a custom camera driver) to a Raspberry Pi (acting as a server) to capture frame data, which is then transmitted to another Raspberry Pi (the client) via socket communication. This client Raspberry Pi will use OpenCV libraries for feature extraction. If the speed limit is exceeded, it will display a warning message, including the speed limit, through a custom I2C driver. Additionally, the client monitors the vehicle's speed and can assume control of the vehicle's acceleration to adhere to the speed limit. Control is returned to the driver when they press a designated button.
+The project, titled "Speed Limit Assist," is focused on developing a prototype system to help drivers maintain appropriate speeds on highways. It will utilize a forward-facing camera connected (over a custom camera driver) to a Raspberry Pi (acting as a server) to capture frame data, which is then transmitted to another Raspberry Pi (the client) via G-streamer. This client Raspberry Pi will use OpenCV libraries for feature extraction. If the speed limit is exceeded, it will display a warning message, including the speed limit, through a custom I2C driver. Additionally, the client monitors the vehicle's speed and can assume control of the vehicle's acceleration to adhere to the speed limit. Control is returned to the driver when they press a designated button.
 
 # Block Diagram
 
@@ -14,6 +14,7 @@ The motivation for this project is driven by our interest to delve into Advanced
 
 * Build custom images for Raspberry Pi 3 model B using Buildroot target build system.
 * Develop custom driver to interface camera with Raspberry Pi 3 model B to acquire data frames.
+* Setup G-streamer for streaming video feed from server to client.
 * Develop a socket server client application to establish communication between the server and client raspberry Pis.
 * Utilize OpenCv on Client Raspberry Pi for feature extraction and detection speed limit from the sign board.
 * Develop custom I2C driver to interface the display for warning signal. 
@@ -52,6 +53,7 @@ The motivation for this project is driven by our interest to delve into Advanced
 # New Content
 
 * Building custom image for Raspberry Pi using Buildroot.
+* G-streamer
 * Custom I2C driver
 * Custom Camera driver
 * Implementing Client
