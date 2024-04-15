@@ -78,7 +78,16 @@ The motivation for this project is driven by our interest to delve into Advanced
 ## Team project members
 
 * Krishna Suhagiya
+- Server Raspberry Pi 3B Bring-up.
+- Interfacing Camera.
+- Set-Up G-Streamer sever.
+- OpenCv application for feature extraction.
+
 * Suhas Srinivasa Reddy
+- Client Raspberry Pi 3B Bring-up.
+- Interfacing OLED diaplay via I2C.
+- Interfacing motor, button and buzzer.
+- Application to control motor speed, buzzer output. 
 
 # Schedule Page
 
