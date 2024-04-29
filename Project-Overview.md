@@ -1,24 +1,22 @@
 # Overview
 
-The project, titled "Speed Limit Assist," is focused on developing a prototype system to help drivers maintain appropriate speeds on highways. It will utilize a forward-facing camera connected (over a custom camera driver) to a Raspberry Pi (acting as a server) to capture frame data, which is then transmitted to another Raspberry Pi (the client) via G-streamer. This client Raspberry Pi will use OpenCV libraries for feature extraction. If the speed limit is exceeded, it will display a warning message, including the speed limit, through a custom I2C driver. Additionally, the client monitors the vehicle's speed and can assume control of the vehicle's acceleration to adhere to the speed limit. Control is returned to the driver when they press a designated button.
+The project, titled "Speed Limit Assist," aims to develop a prototype system designed to help drivers maintain appropriate speeds on highways. It will utilize the OpenCV library to process static PNG images on a server Raspberry Pi to extract speed data from the sign board. This data is then sent over a socket to the client Raspberry Pi. The client Raspberry Pi receives the speed data, which, combined with the position of a switch, is used to notify the driver. A warning message is displayed if the speed limit is exceeded or if the speed is significantly lower than the limit.
 
 # Block Diagram
 
-![](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/blob/main/FinalPojectBlockDiagram.jpeg)
+![Blank diagram](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/143859218/3f0d0066-3b34-44cf-aea9-c58b88de41f9)
 
 # Motivation
 
-The motivation for this project is driven by our interest to delve into Advanced Driver Assistance Systems (ADAS) that prioritize the safety of drivers and passengers, with a particular focus on utilizing Embedded Linux. It offers a valuable chance to acquire knowledge and skills in developing Buildroot modules for custom drivers for the camera module and I2C display, as well as for socket server and client communication.
+The motivation for this project is driven by our interest in exploring Advanced Driver Assistance Systems (ADAS) that enhance the safety of drivers and passengers. This project focuses on employing Embedded Linux, providing an opportunity to learn how to build images using Buildroot and develop custom driver modules. These modules will support various components such as I2C displays, GPIO-based motors and switches, and socket server and client communication. Additionally, the project allows for the exploration of OpenCV and the integration of different modules, aiming to deepen our understanding and proficiency in these advanced technologies.
 
 # Goals
 
 * Build custom images for Raspberry Pi 3 model B using Buildroot target build system.
-* Develop custom driver to interface camera with Raspberry Pi 3 model B to acquire data frames.
-* Setup G-streamer for streaming video feed from server to client.
 * Develop a socket server client application to establish communication between the server and client raspberry Pis.
 * Utilize OpenCv on Client Raspberry Pi for feature extraction and detection speed limit from the sign board.
 * Develop custom I2C driver to interface the display for warning signal. 
-* Interfacing buzzer, button, and motor with client Raspberry pi using GPIO.
+* Interfacing LED, switch, and motor with client Raspberry pi using GPIO.
 
 # Stretched Goal
 
@@ -32,11 +30,10 @@ The motivation for this project is driven by our interest to delve into Advanced
 
 ### Components to be used
 * 2 x Raspberry Pi 3 model B for server and client.
-* Hue USB camera from E-store
 * I2C display
 * DC motor
-* Buzzer
-* Button
+* LED
+* Switch
 
 # Open Source Projects
 
@@ -55,15 +52,13 @@ The motivation for this project is driven by our interest to delve into Advanced
 # New Content
 
 * Building custom image for Raspberry Pi using Buildroot.
-* G-streamer
 * Custom I2C driver
-* Custom Camera driver
-* Implementing Client
-* GPIO for Buzzer, Button and Motor
+* Implementing Socket Client
+* GPIO for LED, Switch and Motor
 
 # Shared Material
 
-* Hue Camera borrowed from E-store for RTES ECEN 5623
+NA
 
 # Source Code Organization
 
@@ -79,15 +74,15 @@ The motivation for this project is driven by our interest to delve into Advanced
 
 * Krishna Suhagiya
 - Server Raspberry Pi 3B Bring-up.
-- Interfacing Camera.
-- Set-Up G-Streamer sever.
+- Socket Sever Application.
 - OpenCv application for feature extraction.
+- Explore G-Streamer
 
 * Suhas Srinivasa Reddy
 - Client Raspberry Pi 3B Bring-up.
-- Interfacing OLED diaplay via I2C.
-- Interfacing motor, button and buzzer.
-- Application to control motor speed, buzzer output. 
+- Interfacing OLED display via I2C.
+- Interfacing motor, switch and LED.
+- Socket Client Application. 
 
 # Schedule Page
 
