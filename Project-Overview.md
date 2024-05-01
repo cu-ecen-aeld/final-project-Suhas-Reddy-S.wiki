@@ -87,6 +87,8 @@ NA
 - Interfacing motor, switch and LED.
 - Socket Client Application. 
 
+[Link To Individual Contribution](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist)
+
 # Schedule Page
 
 [Project Schedule](https://github.com/users/krishnasuhagiya29/projects/1/views/1)
