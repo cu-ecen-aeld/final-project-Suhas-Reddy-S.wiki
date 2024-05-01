@@ -75,6 +75,7 @@ The steps are provided below to use UDP based streaming. Both the Raspberry Pis 
 Note: Replace 192.168.178.84 with the client Raspberry Pi's IP address
 
 **Output:**
+![image](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/34c489c0-2b09-45ab-a2fc-b5f44c61d9d1)
 
 * The following command can be used on the client Raspberry Pi to stream the camera feed received from the server 
 
