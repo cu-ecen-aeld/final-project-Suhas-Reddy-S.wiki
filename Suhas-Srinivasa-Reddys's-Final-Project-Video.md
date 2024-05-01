@@ -19,6 +19,7 @@ The project, titled "Speed Limit Assist," aims to develop a prototype system to 
 - Getting the i2c display working was quite challenging. Buildroot required the selection of many configs, for which wiki pages were helpful, but there were a few more configs that needed to be enabled, for which I referred to online resources. Initializing the display took some time, which required reference to the datasheet and reference manual.
 - The 
 
+
 ## Lessons Learned
 
 In this project, I acquired a diverse set of valuable skills:
