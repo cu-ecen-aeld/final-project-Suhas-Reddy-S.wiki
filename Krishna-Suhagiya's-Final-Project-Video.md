@@ -32,9 +32,10 @@ The demo video demonstrates:
     * autovideosink (sink to the screen) option was not fully functional due to some missing display related configuration. Could have explored more about filesink (sink to the file) option
 
 # Lessons Learnt
-* Explored a video streaming platform like gstreamer
+* Explored a video streaming platform like gstreamer and its related configuration and types of streaming methods
 * Explored and understood how the OCR engine can be used to extract the data from the images
-* Developed a server application and used that with a real hardware
+* Developed a server application and used that to send the data from one real hardware to the another one
 
 # References
 * https://github.com/h/pytesseract
+* https://gstreamer.freedesktop.org/
