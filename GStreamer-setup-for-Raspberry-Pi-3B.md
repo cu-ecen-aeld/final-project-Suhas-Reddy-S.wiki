@@ -70,12 +70,12 @@ The steps are provided below to use UDP based streaming. Both the Raspberry Pis 
 
 * The following command can be used on the server Raspberry Pi by choosing any of the supported width, height and framerate configuration to start the streaming of camera feed:
 
-`gst-launch-1.0 -v v4l2src device=/dev/video0 num-buffers=-1 ! video/x-raw, width=1280, height=720, framerate=10/1 ! videoconvert ! jpegenc ! rtpjpegpay ! udpsink host=192.168.178.84 port=5200`
+`gst-launch-1.0 -v v4l2src device=/dev/video0 num-buffers=-1 ! video/x-raw, width=1280, height=720, framerate=10/1 ! videoconvert ! jpegenc ! rtpjpegpay ! udpsink host=10.0.0.15 port=5200`
 
-Note: Replace 192.168.178.84 with the client Raspberry Pi's IP address
+Note: Replace 10.0.0.15 with the client Raspberry Pi's IP address
 
 **Output:**
-![image](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/34c489c0-2b09-45ab-a2fc-b5f44c61d9d1)
+![image](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/2af7fe31-01c7-4665-b0ed-a748d252e035)
 
 * The following command can be used on the client Raspberry Pi to stream the camera feed received from the server 
 
