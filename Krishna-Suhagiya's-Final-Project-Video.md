@@ -23,7 +23,7 @@ The demo video demonstrates:
     * BR2_TARGET_ROOTFS_EXT2_SIZE was not enough to enable the gstreamer configurations. So, had to increase the ext2 filesystem from 120M to 250M.
     * UUID is required to be enabled as done in https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/e6eea2306f36b894ba8d6a37da579b54a82ffce9 to fix this error: 
         * ![uuid](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/2d6c95bf-271f-4a0b-b7fb-00fb4e3a7310)
-    * Enable the graphics related configurations: 
+    * Enable the graphics and display related configurations: 
         * https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/e6eea2306f36b894ba8d6a37da579b54a82ffce9
         * https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/942b8b26024366447392374c1eed1faddabb7c3c
         * https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/c544c1bc0b8890f445331b1911d246c183fec63d
@@ -34,6 +34,7 @@ The demo video demonstrates:
 # Lessons Learnt
 * Explored a video streaming platform like gstreamer
 * Explored and understood how the OCR engine can be used to extract the data from the images
+* Developed a server application and used that with a real hardware
 
 # References
 * https://github.com/h/pytesseract
