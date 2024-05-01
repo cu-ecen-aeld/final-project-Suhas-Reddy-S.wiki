@@ -17,9 +17,15 @@ The project, titled "Speed Limit Assist," aims to develop a prototype system to 
 ## Challenges
 
 - Getting the i2c display working was quite challenging. Buildroot required the selection of many configs, for which wiki pages were helpful, but there were a few more configs that needed to be enabled, for which I referred to online resources. Initializing the display took some time, which required reference to the datasheet and reference manual.
-- The 
-
+- The raspberry Pi wasn't able to drive the motor which required an external amplifier and took some effort to working. 
 
 ## Lessons Learned
 
 In this project, I acquired a diverse set of valuable skills:
+
+- Gained experience in building images for actual hardware using Buildroot target system. 
+- Learnt more about developing Buildroot modules to install custom applications and scripts into the rootfs of the newly built image.
+- Learnt how to use shell scripts to control peripherals and how to call them in the C program.
+- Learnt how to interface i2c OLED display and load the module.
+- Learnt how to develop socket Client program.
+
