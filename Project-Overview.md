@@ -4,7 +4,7 @@ The project, titled "Speed Limit Assist," aims to develop a prototype system des
 
 # Block Diagram
 
-![Blank diagram](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/143859218/3f0d0066-3b34-44cf-aea9-c58b88de41f9)
+![BlockDiagram](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/143859218/426cd8f5-def1-43ce-a4a3-55c0520dbb61)
 
 # Motivation
 
@@ -75,19 +75,19 @@ NA
 
 ## Team project members
 
-* Krishna Suhagiya
+* Krishna Suhagiya [Individual Contribution](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/wiki/Krishna-Suhagiya's-Contribution-to-Speed-Limit-Assist)
 - Server Raspberry Pi 3B Bring-up.
 - Socket Sever Application.
 - OpenCv application for feature extraction.
-- Explore G-Streamer
+- [Explore G-Streamer](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/wiki/GStreamer-setup-for-Raspberry-Pi-3B) 
 
-* Suhas Srinivasa Reddy
+* Suhas Srinivasa Reddy [Individual Contribution](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist)
 - Client Raspberry Pi 3B Bring-up.
 - Interfacing OLED display via I2C.
 - Interfacing motor, switch and LED.
 - Socket Client Application. 
 
-[Link To Individual Contribution](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist)
+
 
 # Schedule Page
 
