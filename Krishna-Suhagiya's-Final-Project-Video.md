@@ -18,6 +18,8 @@ The demo video demonstrates:
 * How to run the project demo with the above implementation and the [client](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist) implementation
 
 # Challenges
+* There were not enough references for enabling the gstreamer from buildroot configurations. So, it was required to go step by step as following:
+    * 
 * Switch to using the OCR due to time crunch as enabling the gstreamer option took longer than expected. 
     * autovideosink (sink to the screen) option was not fully functional due to some missing display related configuration. Could have explored more about filesink (sink to the file) option
 
