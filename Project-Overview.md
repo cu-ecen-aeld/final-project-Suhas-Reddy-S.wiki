@@ -42,7 +42,7 @@ The motivation for this project is driven by our interest in exploring Advanced 
 * [Buildroot - BusyBox](https://git.busybox.net/buildroot/?h=2022.02.x)
 * [G-Streamer](https://github.com/buildroot/buildroot/tree/2022.02.x/package/gstreamer1)
 * [Cameradriver](https://www.linuxtv.org/downloads/legacy/video4linux/v4l2dwgNew.html)
-* [OpenCv](https://github.com/opencv/opencv)
+* [pytesseract](https://pypi.org/project/pytesseract/)
 * [I2Cdriver](https://www.kernel.org/doc/html/latest/i2c/writing-clients.html)
 
 # Previously Discussed Content
