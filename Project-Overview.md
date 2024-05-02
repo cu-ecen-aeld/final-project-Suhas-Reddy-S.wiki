@@ -81,7 +81,7 @@ NA
 - OpenCv application for feature extraction.
 - [Explore G-Streamer](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/wiki/GStreamer-setup-for-Raspberry-Pi-3B) 
 
-* Suhas Srinivasa Reddy [Demo Video](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist)
+* Suhas Srinivasa Reddy [Demo Video](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Final-Project-Video)
 - Client Raspberry Pi 3B Bring-up.
 - Interfacing OLED display via I2C.
 - Interfacing motor, switch and LED.
