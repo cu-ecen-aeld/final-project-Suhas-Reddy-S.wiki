@@ -19,17 +19,17 @@ The demo video demonstrates:
 
 # Challenges
 * There were not enough references for enabling the gstreamer from buildroot configurations. So, it was required to go step by step as following:
-    * Enable all the basic gstreamer configurations: https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/06377bc79c204a1a02e8add810617abc6db69fe7
+    * Enable all basic gstreamer configurations: https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/06377bc79c204a1a02e8add810617abc6db69fe7
     * BR2_TARGET_ROOTFS_EXT2_SIZE was not enough to enable the gstreamer configurations. So, had to increase the ext2 filesystem from 120M to 250M.
     * UUID is required to be enabled as done in https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/e6eea2306f36b894ba8d6a37da579b54a82ffce9 to fix this error: 
         * ![uuid](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/assets/144068129/2d6c95bf-271f-4a0b-b7fb-00fb4e3a7310)
-    * Enable the graphics and display related configurations: 
+    * Enable the graphics, display, utilities and dependent configurations: 
         * https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/e6eea2306f36b894ba8d6a37da579b54a82ffce9
         * https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/942b8b26024366447392374c1eed1faddabb7c3c
         * https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/c544c1bc0b8890f445331b1911d246c183fec63d
         * https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/commit/67803ac0166ae7db9719fdf76216f70ae5dbbe6f
 * Switch to using the OCR due to time crunch as enabling the gstreamer option took longer than expected. 
-    * autovideosink (sink to the screen) option was not fully functional due to some missing display related configuration. Could have explored more about filesink (sink to the file) option
+    * autovideosink (sink to the screen) option was not fully functional due to some missing display related configuration. Could have explored more about the other sink options.
 
 # Lessons Learnt
 * Explored a video streaming platform like gstreamer and its related configuration and types of streaming methods
