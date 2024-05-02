@@ -95,6 +95,5 @@ NA
 
 # Student Video Demos
 Krishna Suhagiya's Final Project Video 
+
 Suhas Srinivasa Reddy's Final Project Video
-Jayash Arun Raulkar Final Project Video [Link](https://github.com/cu-ecen-aeld/final-project-JayashCUB/wiki/Jayash-Arun-Raulkar's-Final-Project-Demo-Video)
-Aneesh Gurram Final Project Video [Link](https://github.com/cu-ecen-aeld/final-project-JayashCUB/wiki/Aneesh-Final-Project-Demo)
