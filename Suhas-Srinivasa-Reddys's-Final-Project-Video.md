@@ -6,7 +6,7 @@ The project, titled "Speed Limit Assist," aims to develop a prototype system to 
 
 ## Video outline
 
-- Demo video link 
+- [Demo video link](https://www.youtube.com/watch?v=bZ-KuQsORQE)
 
 - Project Overview
 - Project Block Diagram
