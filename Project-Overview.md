@@ -75,13 +75,13 @@ NA
 
 ## Team project members
 
-* Krishna Suhagiya [Individual Contribution](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/wiki/Krishna-Suhagiya's-Contribution-to-Speed-Limit-Assist)
+* Krishna Suhagiya [Demo Video](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/wiki/Krishna-Suhagiya's-Contribution-to-Speed-Limit-Assist)
 - Server Raspberry Pi 3B Bring-up.
 - Socket Sever Application.
 - OpenCv application for feature extraction.
 - [Explore G-Streamer](https://github.com/cu-ecen-aeld/final-project-krishnasuhagiya29/wiki/GStreamer-setup-for-Raspberry-Pi-3B) 
 
-* Suhas Srinivasa Reddy [Individual Contribution](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist)
+* Suhas Srinivasa Reddy [Demo Video](https://github.com/cu-ecen-aeld/final-project-Suhas-Reddy-S/wiki/Suhas-Srinivasa-Reddys's-Contribution-to-Speed-Limit-Assist)
 - Client Raspberry Pi 3B Bring-up.
 - Interfacing OLED display via I2C.
 - Interfacing motor, switch and LED.
